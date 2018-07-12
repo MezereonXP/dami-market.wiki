@@ -35,3 +35,6 @@
 * [9.1 计算总额](https://github.com/MezereonXP/dami-market/wiki/计算总额)
 * [9.2 添加地址](https://github.com/MezereonXP/dami-market/wiki/添加地址)
 * [9.3 付款](https://github.com/MezereonXP/dami-market/wiki/付款)
+### 10. 个人中心
+* [10.1 个人信息修改](https://github.com/MezereonXP/dami-market/wiki/个人信息修改)
+* [10.1 头像地址上传](https://github.com/MezereonXP/dami-market/wiki/头像地址上传)
